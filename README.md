@@ -1,3 +1,3 @@
-Maki Ogura
+Best regards,
 
-<img src="https://raw.githubusercontent.com/akimaguro/mail-signature/main/IMG_5079.gif" width="100">
+<img src="https://raw.githubusercontent.com/akimaguro/mail-signature/main/maki_signature_3x.gif" width="100">
